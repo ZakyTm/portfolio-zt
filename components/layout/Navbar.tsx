@@ -60,7 +60,7 @@ export default function Navbar() {
                     <div className="flex items-center gap-2 pl-2 border-l border-white/10">
                         {/* Resume/CV Button */}
                         <a
-                            href="/cv/resume.pdf"
+                            href={language === 'fr' ? "/cv/resume_fr.pdf" : "/cv/resume_en.pdf"}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-primary/20 text-primary hover:bg-primary/30 transition-colors"
@@ -115,7 +115,7 @@ export default function Navbar() {
                             <div className="flex items-center gap-3 py-2 border-t border-white/10 pt-4">
                                 {/* Resume/CV Button - Mobile */}
                                 <a
-                                    href="/cv/resume.pdf"
+                                    href={language === 'fr' ? "/cv/resume_fr.pdf" : "/cv/resume_en.pdf"}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-medium bg-primary/20 text-primary"
