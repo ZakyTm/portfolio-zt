@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 10pt;
+    line-height: 1.4;
+    color: #333;
+    max-width: 210mm;
+    margin: 0 auto;
+    padding: 10mm 15mm;
+    background-color: #fff;
+}
+
+/* Header Section */
+h1 {
+    font-size: 24pt;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #1a1a1a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+/* Subheader / Role */
+p strong {
+    display: block;
+    text-align: center;
+    font-size: 12pt;
+    color: #6d28d9;
+    /* Violet-700 to match site theme */
+    margin-bottom: 15px;
+}
+
+/* Contact Info Line */
+p {
+    margin-bottom: 10px;
+}
+
+/* Section Headings */
+h2 {
+    font-size: 14pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #4c1d95;
+    /* Violet-900 */
+    border-bottom: 2px solid #ddd6fe;
+    /* Violet-200 */
+    padding-bottom: 5px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Job Titles */
+h3 {
+    font-size: 11pt;
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 2px;
+    color: #1f2937;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Experience Details */
+ul {
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 4px;
+    color: #4b5563;
+    /* Gray-600 */
+}
+
+/* Skills Section */
+strong {
+    font-weight: 600;
+    color: #111;
+}
+
+/* Links */
+a {
+    color: #6d28d9;
+    text-decoration: none;
+}
+
+/* Horizontal Rule override */
+hr {
+    border: 0;
+    border-top: 1px solid #e5e7eb;
+    margin: 15px 0;
+}
+
+/* Print specific adjustments */
+@media print {
+    body {
+        padding: 0;
+        margin: 15mm;
+    }
+
+    a {
+        text-decoration: none;
+        color: #000;
+    }
+}
