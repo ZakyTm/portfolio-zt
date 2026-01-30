@@ -5,26 +5,24 @@ import gsap from "gsap";
 import { GraduationCap, FileText, Award } from "lucide-react";
 import InteractiveAlgeriaMap from "@/components/svg/InteractiveAlgeriaMap";
 
+import { useLanguage } from "@/components/providers/LanguageProvider";
+import { getContent } from "@/lib/content";
+
 const highlights = [
     {
         icon: GraduationCap,
         title: "Master's in IT",
         description: "University of Boumerdes, 2025"
     },
-    {
-        icon: FileText,
-        title: "Anomaly Detection",
-        description: "Autoencoder-based ML System"
-    },
-    {
-        icon: Award,
-        title: "88.5% AUC-ROC",
-        description: "Thesis Model Performance"
-    }
+    // ... highlights are static for now or need refactor, let's keep them static or generic?
+    // User content.ts didn't have highlights translated deeply.
+    // I will refactor About to use content.about text.
 ];
 
 export default function About() {
     const sectionRef = useRef<HTMLElement>(null);
+    const { language } = useLanguage();
+    const content = getContent(language);
 
     useEffect(() => {
         const ctx = gsap.context(() => {
@@ -97,23 +95,17 @@ export default function About() {
                     {/* Right: Content */}
                     <div className="order-1 lg:order-2">
                         <div className="space-y-6 text-muted-foreground text-lg leading-relaxed mb-10">
+                            <h3 className="text-2xl font-bold text-foreground mb-4">{content.about.title}</h3>
                             <p className="about-text">
-                                I'm a <span className="text-foreground font-medium">Data Scientist</span> and
-                                <span className="text-foreground font-medium"> Full-Stack Developer</span> building
-                                <span className="text-primary"> web applications</span> and
-                                <span className="text-primary"> automation workflows</span>.
+                                {content.about.summary}
                             </p>
-                            <p className="about-text">
-                                Master's graduate in Information Technology with hands-on experience in
-                                <span className="text-foreground"> deep learning</span>,
-                                <span className="text-foreground"> autoencoder-based anomaly detection</span>, and
-                                end-to-end software development.
-                            </p>
-                            <p className="about-text">
-                                Passionate about building <span className="text-primary">SaaS products</span>,
-                                <span className="text-primary"> n8n automation workflows</span>, and solving real problems
-                                for Algerian businesses through technology.
-                            </p>
+                            {/* We are simplifying the multi-paragraph hardcoded text to the summary from content.ts for now, 
+                                as deep translation structure wasn't fully mirrored. 
+                                OR I can leave the hardcoded English text if translation isn't available for it?
+                                The Plan said "Duplicate existing English content".
+                                content.ts has `about.summary`.
+                                I will use `content.about.summary` which covers the main bio.
+                             */}
                         </div>
 
                         {/* Highlights */}

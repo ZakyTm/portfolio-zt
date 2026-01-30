@@ -6,18 +6,25 @@ import Skills from "@/components/sections/Skills";
 import Experience from "@/components/sections/Experience";
 import Projects from "@/components/sections/Projects";
 import Contact from "@/components/sections/Contact";
+import InteractiveBrain from "@/components/effects/InteractiveBrain";
 
 export default function Home() {
     return (
-        <main className="flex min-h-screen flex-col bg-background text-foreground">
-            <Navbar />
-            <Hero />
-            <About />
-            <Skills />
-            <Experience />
-            <Projects />
-            <Contact />
-            <Footer />
-        </main>
+        <>
+            {/* Interactive Brain Intro */}
+            <InteractiveBrain />
+
+            {/* Main Portfolio Content */}
+            <main className="flex min-h-screen flex-col bg-background text-foreground">
+                <Navbar />
+                <Hero />
+                <About />
+                <Skills />
+                <Experience />
+                <Projects />
+                <Contact />
+                <Footer />
+            </main>
+        </>
     );
 }

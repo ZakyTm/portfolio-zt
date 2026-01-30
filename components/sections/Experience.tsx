@@ -4,7 +4,8 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Briefcase, GraduationCap, Calendar } from "lucide-react";
-import { siteContent, type ExperienceItem } from "@/lib/content";
+import { useLanguage } from "@/components/providers/LanguageProvider";
+import { getContent, type ExperienceItem } from "@/lib/content";
 import { cn } from "@/lib/utils";
 
 // Register ScrollTrigger plugin
@@ -17,7 +18,9 @@ export default function Experience() {
     const progressRef = useRef<HTMLDivElement>(null);
     const timelineContainerRef = useRef<HTMLDivElement>(null);
 
-    const { experience } = siteContent;
+    const { language } = useLanguage();
+    const content = getContent(language);
+    const { experienceItems: experience, experience: experienceTitles } = content;
 
     useEffect(() => {
         const ctx = gsap.context(() => {
@@ -82,9 +85,9 @@ export default function Experience() {
 
             <div className="container mx-auto px-4 relative z-10">
                 <div className="text-center mb-16">
-                    <p className="text-primary font-medium tracking-widest uppercase mb-4 text-sm">Journey</p>
+                    <p className="text-primary font-medium tracking-widest uppercase mb-4 text-sm">{experienceTitles.subtitle}</p>
                     <h2 className="text-4xl md:text-5xl font-serif font-bold">
-                        Experience & <span className="italic text-primary">Education</span>
+                        {experienceTitles.title}
                     </h2>
                 </div>
 

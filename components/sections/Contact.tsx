@@ -3,9 +3,14 @@
 import { useRef, useState } from "react";
 import { Send, MapPin, Mail, Github, Linkedin } from "lucide-react";
 
+import { useLanguage } from "@/components/providers/LanguageProvider";
+import { getContent } from "@/lib/content";
+
 export default function Contact() {
     const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
     const formRef = useRef<HTMLFormElement>(null);
+    const { language } = useLanguage();
+    const content = getContent(language);
 
     async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
         e.preventDefault();
@@ -28,8 +33,8 @@ export default function Contact() {
 
                 {/* Contact Info */}
                 <div>
-                    <p className="text-primary font-medium tracking-widest uppercase mb-4 text-sm">Contact</p>
-                    <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">Let's start a project together</h2>
+                    <p className="text-primary font-medium tracking-widest uppercase mb-4 text-sm">{content.contact.title}</p>
+                    <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">{content.contact.subtitle}</h2>
                     <p className="text-muted-foreground text-lg mb-8 max-w-md leading-relaxed">
                         Have an idea for a machine learning project or need a full-stack solution?
                         I'm currently available for new projects.
@@ -130,7 +135,7 @@ export default function Contact() {
                             ) : status === "success" ? (
                                 "Message Sent!"
                             ) : (
-                                <>Send Message <Send size={18} /></>
+                                <>{content.contact.cta} <Send size={18} /></>
                             )}
                         </button>
                     </form>

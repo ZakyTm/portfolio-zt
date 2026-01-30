@@ -6,12 +6,15 @@ import Link from "next/link";
 import gsap from "gsap";
 import { cn } from "@/lib/utils";
 import { Github, Linkedin, ArrowRight } from "lucide-react";
-import { siteContent } from "@/lib/content";
+import { useLanguage } from "@/components/providers/LanguageProvider";
+import { getContent } from "@/lib/content";
 import TypewriterText from "@/components/effects/TypewriterText";
 
 export default function Hero() {
     const containerRef = useRef<HTMLDivElement>(null);
-    const { hero, social } = siteContent;
+    const { language } = useLanguage();
+    const content = getContent(language);
+    const { hero, social } = content;
 
     useEffect(() => {
         const ctx = gsap.context(() => {

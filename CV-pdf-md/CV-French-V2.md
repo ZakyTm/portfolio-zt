@@ -143,7 +143,3 @@ Portfolio de développement Flutter incluant :
 📍 Boumerdès, Algérie  
 💼 LinkedIn  
 💻 GitHub
-
----
-
-*Ouvert aux opportunités | Disponible pour le travail à distance*

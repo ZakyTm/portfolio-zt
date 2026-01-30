@@ -4,25 +4,26 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, X, FileText, Globe } from "lucide-react";
 import { useTheme } from "next-themes";
 import { cn } from "@/lib/utils";
-
-
-
-
-const navItems = [
-    { name: "About", path: "/#about" },
-    { name: "Skills", path: "/#skills" },
-    { name: "Work", path: "/#work" },
-    { name: "Blog", path: "/blog" },
-    { name: "Contact", path: "/#contact" },
-];
+import { useLanguage } from "@/components/providers/LanguageProvider";
+import { getContent } from "@/lib/content";
 
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
     const [scrolled, setScrolled] = useState(false);
     const pathname = usePathname();
+    const { language, toggleLanguage } = useLanguage();
+    const content = getContent(language);
+
+    const navItems = [
+        { name: content.nav.about, path: "/#about" },
+        { name: content.nav.skills, path: "/#skills" },
+        { name: content.nav.work, path: "/#work" },
+        { name: content.nav.blog, path: "/blog" },
+        { name: content.nav.contact, path: "/#contact" },
+    ];
 
     useEffect(() => {
         const handleScroll = () => {
@@ -55,7 +56,29 @@ export default function Navbar() {
                             {item.name}
                         </Link>
                     ))}
-                    <div className="pl-2 border-l border-white/10">
+
+                    <div className="flex items-center gap-2 pl-2 border-l border-white/10">
+                        {/* Resume/CV Button */}
+                        <a
+                            href="/cv/resume.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-primary/20 text-primary hover:bg-primary/30 transition-colors"
+                        >
+                            <FileText size={14} />
+                            {content.nav.resume}
+                        </a>
+
+                        {/* Language Toggle */}
+                        <button
+                            onClick={toggleLanguage}
+                            className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-white/5 text-muted-foreground hover:bg-white/10 hover:text-foreground transition-colors"
+                            aria-label="Toggle Language"
+                        >
+                            <Globe size={14} />
+                            {language.toUpperCase()}
+                        </button>
+
                         <ThemeToggle />
                     </div>
                 </div>
@@ -76,7 +99,7 @@ export default function Navbar() {
                         initial={{ opacity: 0, y: -20 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: -20 }}
-                        className="absolute top-full left-0 right-0 bg-background border-b border-border md:hidden"
+                        className="absolute top-full left-0 right-0 bg-background border-b border-border md:hidden mt-2 rounded-2xl overflow-hidden"
                     >
                         <div className="flex flex-col p-4 gap-4">
                             {navItems.map((item) => (
@@ -89,7 +112,27 @@ export default function Navbar() {
                                     {item.name}
                                 </Link>
                             ))}
-                            <div className="py-2">
+                            <div className="flex items-center gap-3 py-2 border-t border-white/10 pt-4">
+                                {/* Resume/CV Button - Mobile */}
+                                <a
+                                    href="/cv/resume.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-medium bg-primary/20 text-primary"
+                                >
+                                    <FileText size={16} />
+                                    {content.nav.resume}
+                                </a>
+
+                                {/* Language Toggle - Mobile */}
+                                <button
+                                    onClick={toggleLanguage}
+                                    className="flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-medium bg-white/5 text-muted-foreground"
+                                >
+                                    <Globe size={16} />
+                                    {language.toUpperCase()}
+                                </button>
+
                                 <ThemeToggle />
                             </div>
                         </div>

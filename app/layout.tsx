@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
+import { LanguageProvider } from "@/components/providers/LanguageProvider";
 import SmoothScroll from "@/components/providers/SmoothScroll";
 import CustomCursor from "@/components/effects/CustomCursor";
 import LoadingScreen from "@/components/effects/LoadingScreen";
@@ -44,11 +45,13 @@ export default function RootLayout({
                     enableSystem
                     disableTransitionOnChange
                 >
-                    <SmoothScroll>
-                        <LoadingScreen />
-                        <CustomCursor />
-                        {children}
-                    </SmoothScroll>
+                    <LanguageProvider>
+                        <SmoothScroll>
+                            <LoadingScreen />
+                            <CustomCursor />
+                            {children}
+                        </SmoothScroll>
+                    </LanguageProvider>
                 </ThemeProvider>
             </body>
         </html>
