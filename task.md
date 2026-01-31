@@ -7,4 +7,7 @@
 - [x] Update `cv_fr.md` with real links and project details
 - [x] (Skipped) Automated PDF generation (Tool timed out)
 - [x] Create print-ready HTML versions
-- [ ] User to Print-to-PDF
+- [x] Implement dynamic "Resume" link in Navbar (English/French)
+- [x] Sync dates and Djezzy content across all files
+- [x] Add "Interactive Neural Portfolio" to CVs
+- [ ] User to Print-to-PDF manually

@@ -29,12 +29,25 @@ Two formats provided in `CV-final/`:
 
 > **Note**: The automated PDF tool timed out. The HTML files are styled specifically for printing. Open them in your browser and use **Print to PDF (Ctrl+P)** for a perfect, vector-quality result.
 
+### 4. **Portfolio Integration**
+- **Dynamic Navbar**: The "Resume" button now automatically points to the correct PDF based on the selected language (`resume_en.pdf` or `resume_fr.pdf`).
+- **Portfolio Project**: Added the "Interactive Neural Portfolio" to the CV experience section.
+- **Date Sync**: Synced all project dates (Djezzy: Feb 2025 - June 2025) across HTML and Markdown.
+
 ## Validation Results
 - **Content Check**: Verified no "self-praise" words remained.
 - **Formatting**: CSS ensures consistent margins and font (Inter) for ATS compatibility.
+- **Functionality**: Navbar link logic uses `useLanguage()` hook to switch targets dynamically.
 
-## Next Steps
-1.  Open `CV-final/cv_en.html` in Chrome/Edge.
-2.  Press `Ctrl+P`.
-3.  Save as PDF.
-4.  Upload to your portfolio assets.
+## Next Steps (Action Required)
+
+1.  Open `CV-final/cv_en.html` in your browser.
+2.  Press `Ctrl+P` (Print).
+3.  **Important**: Save as `resume_en.pdf`.
+4.  Open `CV-final/cv_fr.html`.
+5.  Press `Ctrl+P`.
+6.  **Important**: Save as `resume_fr.pdf`.
+7.  Move both files to the `public/cv/` directory in your project (I have created this folder for you).
+    - `public/cv/resume_en.pdf`
+    - `public/cv/resume_fr.pdf`
+8.  Deploy your portfolio!

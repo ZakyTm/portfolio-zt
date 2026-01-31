@@ -38,7 +38,7 @@ Data Scientist and Full-Stack Developer with a background in fraud detection sys
 ## PROFESSIONAL EXPERIENCE
 
 ### Data Scientist Intern | Djezzy Telecommunications
-**January 2025 – May 2025**
+**February 2025 – June 2025**
 
 **Project: Commercial Fraud Detection System**
 
@@ -87,6 +87,11 @@ Data Scientist and Full-Stack Developer with a background in fraud detection sys
 ---
 
 ## TECHNICAL PROJECTS
+
+### Interactive Neural Portfolio | January 2026
+Bilingual personal portfolio featuring dynamic brain visualization.
+- Developed responsive site using Next.js 16, TypeScript, and Tailwind CSS.
+- Implemented interactive "Neural" UI with Framer Motion and real-time language switching.
 
 ### AI Voice Agent for Language Learning | August 2025 – Present
 Building intelligent voice assistant for English learning and public speaking.

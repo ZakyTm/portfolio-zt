@@ -38,7 +38,7 @@ Data Scientist et Développeur Full-Stack avec une expérience dans les système
 ## EXPÉRIENCE PROFESSIONNELLE
 
 ### Stagiaire Data Scientist | Djezzy Télécommunications
-**Janvier 2025 – Mai 2025**
+**Février 2025 – Juin 2025**
 
 **Projet : Système de Détection de Fraude Commerciale**
 
@@ -87,6 +87,11 @@ Data Scientist et Développeur Full-Stack avec une expérience dans les système
 ---
 
 ## PROJETS TECHNIQUES
+
+### Portfolio Neural Interactif | Janvier 2026
+Portfolio personnel bilingue avec visualisation dynamique du cerveau.
+- Développement du site réactif avec Next.js 16, TypeScript et Tailwind CSS.
+- Implémentation d'interface utilisateur « Neurale » interactive avec Framer Motion et gestion bilingue.
 
 ### Agent Vocal IA pour l'Apprentissage des Langues | Août 2025 – Présent
 Construction d'un assistant vocal intelligent pour l'apprentissage de l'anglais.

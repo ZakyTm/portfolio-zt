@@ -8,6 +8,12 @@
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
             font-family: 'Inter', sans-serif;
             font-size: 10pt;
@@ -52,6 +58,7 @@
             padding-bottom: 5px;
             margin-top: 20px;
             margin-bottom: 10px;
+            page-break-after: avoid;
         }
 
         h3 {
@@ -62,12 +69,19 @@
             color: #1f2937;
             display: flex;
             justify-content: space-between;
+            page-break-after: avoid;
+        }
+
+        p {
+            margin-bottom: 10px;
+            page-break-inside: avoid;
         }
 
         ul {
             margin-top: 5px;
             margin-bottom: 10px;
             padding-left: 20px;
+            page-break-inside: avoid;
         }
 
         li {
@@ -89,13 +103,23 @@
             border: 0;
             border-top: 1px solid #e5e7eb;
             margin: 15px 0;
+            page-break-after: avoid;
+        }
+
+        .section {
+            page-break-inside: avoid;
+            margin-bottom: 15px;
+        }
+
+        .experience-item {
+            page-break-inside: avoid;
+            margin-bottom: 20px;
         }
 
         @media print {
             body {
                 padding: 0;
                 margin: 15mm;
-                serialized: "print";
             }
 
             a {
@@ -106,6 +130,31 @@
             .no-print {
                 display: none;
             }
+
+            h2 {
+                page-break-after: avoid;
+            }
+
+            h3 {
+                page-break-after: avoid;
+            }
+
+            .section {
+                page-break-inside: avoid;
+            }
+
+            .experience-item {
+                page-break-inside: avoid;
+            }
+
+            ul {
+                page-break-inside: avoid;
+            }
+        }
+
+        @page {
+            margin: 15mm;
+            size: A4;
         }
     </style>
 </head>
@@ -127,135 +176,173 @@
 
     <hr>
 
-    <h2>RÉSUMÉ PROFESSIONNEL</h2>
-    <p>Data Scientist et Développeur Full-Stack avec une expérience dans les systèmes de détection de fraude et les
-        pipelines de machine learning. Titulaire d'un Master en Technologies de l'Information. Focus technique sur
-        l'apprentissage profond non supervisé, l'ingénierie de caractéristiques et le développement logiciel complet.
-        Chercheur publié sur les applications du deep learning pour la détection de fraude dans les télécommunications.
-    </p>
+    <div class="section">
+        <h2>RÉSUMÉ PROFESSIONNEL</h2>
+        <p>Data Scientist et Développeur Full-Stack avec une expérience dans les systèmes de détection de fraude et les
+            pipelines de machine learning. Titulaire d'un Master en Technologies de l'Information. Focus technique sur
+            l'apprentissage profond non supervisé, l'ingénierie de caractéristiques et le développement logiciel
+            complet.
+            Chercheur publié sur les applications du deep learning pour la détection de fraude dans les
+            télécommunications.
+        </p>
+    </div>
 
     <hr>
 
-    <h2>COMPÉTENCES TECHNIQUES</h2>
-    <p>
-        <strong>Machine Learning & IA</strong><br>
-        - <strong>Deep Learning</strong> : Deep Autoencoders, VAE, TensorFlow, PyTorch, Scikit-learn<br>
-        - <strong>Apprentissage Non Supervisé</strong> : One-Class SVM, Isolation Forest, K-means Clustering<br>
-        - <strong>Analyse de Modèles</strong> : SHAP (explicabilité), UMAP (réduction dimensionnelle)<br>
-        - <strong>IA Vocale</strong> : LiveKit, OpenAI API, Speech-to-Text (STT), Text-to-Speech (TTS), Voice Activity
-        Detection (VAD)
-    </p>
-    <p>
-        <strong>Développement Logiciel</strong><br>
-        - <strong>Programmation</strong> : Python (2+ ans), JavaScript, C/C++, OCaml, Java<br>
-        - <strong>Développement Web</strong> : React, Laravel (PHP), FastAPI, Flutter<br>
-        - <strong>Base de Données</strong> : PostgreSQL, Optimisation de Requêtes, Algorithme de Recuit Simulé<br>
-        - <strong>Outils</strong> : Git, Docker, Administration Linux, Streamlit
-    </p>
-    <p>
-        <strong>Pratiques de Développement</strong><br>
-        - Développement & Intégration d'API<br>
-        - Architecture Full-Stack<br>
-        - Structures de Données & Algorithmes<br>
-        - Automatisation de Workflows (n8n)
-    </p>
+    <div class="section">
+        <h2>COMPÉTENCES TECHNIQUES</h2>
+        <p>
+            <strong>Machine Learning & IA</strong><br>
+            - <strong>Deep Learning</strong> : Deep Autoencoders, VAE, TensorFlow, PyTorch, Scikit-learn<br>
+            - <strong>Apprentissage Non Supervisé</strong> : One-Class SVM, Isolation Forest, K-means Clustering<br>
+            - <strong>Analyse de Modèles</strong> : SHAP (explicabilité), UMAP (réduction dimensionnelle)<br>
+            - <strong>IA Vocale</strong> : LiveKit, OpenAI API, Speech-to-Text (STT), Text-to-Speech (TTS), Voice
+            Activity
+            Detection (VAD)
+        </p>
+        <p>
+            <strong>Développement Logiciel</strong><br>
+            - <strong>Programmation</strong> : Python (2+ ans), JavaScript, C/C++, OCaml, Java<br>
+            - <strong>Développement Web</strong> : React, Laravel (PHP), FastAPI, Flutter<br>
+            - <strong>Base de Données</strong> : PostgreSQL, Optimisation de Requêtes, Algorithme de Recuit Simulé<br>
+            - <strong>Outils</strong> : Git, Docker, Administration Linux, Streamlit
+        </p>
+        <p>
+            <strong>Pratiques de Développement</strong><br>
+            - Développement & Intégration d'API<br>
+            - Architecture Full-Stack<br>
+            - Structures de Données & Algorithmes<br>
+            - Automatisation de Workflows (n8n)
+        </p>
+    </div>
 
     <hr>
 
     <h2>EXPÉRIENCE PROFESSIONNELLE</h2>
 
-    <h3>Stagiaire Data Scientist | Djezzy Télécommunications <span style="font-weight:normal; font-size:10pt;">Janvier
-            2025 – Mai 2025</span></h3>
-    <p><strong>Projet : Système de Détection de Fraude Commerciale</strong></p>
-    <ul>
-        <li>Conception d'un pipeline complet de détection de fraude sur données transactionnelles.</li>
-        <li>Ingénierie de 26 features, normalisant les données de 58 wilayas.</li>
-        <li>Développement d'un modèle Deep Autoencoder atteignant 88,5% AUC-ROC (non supervisé).</li>
-        <li>Comparaison d'algorithmes : VAE, One-Class SVM, Isolation Forest, K-means.</li>
-        <li>Prototype de scoring temps réel (FastAPI/React) avec analyse SHAP.</li>
-    </ul>
+    <div class="experience-item">
+        <h3>Stagiaire Data Scientist | Djezzy Télécommunications <span
+                style="font-weight:normal; font-size:10pt;">février
+                2025 – juin 2025</span></h3>
+        <p><strong>Projet : Système de Détection de Fraude Commerciale</strong></p>
+        <ul>
+            <li>Conception d'un pipeline complet de détection de fraude sur données transactionnelles.</li>
+            <li>Ingénierie de 26 features, normalisant les données de 58 wilayas.</li>
+            <li>Développement d'un modèle Deep Autoencoder atteignant 88,5% AUC-ROC (non supervisé).</li>
+            <li>Comparaison d'algorithmes : VAE, One-Class SVM, Isolation Forest, K-means.</li>
+            <li>Prototype de scoring temps réel (FastAPI/React) avec analyse SHAP.</li>
+        </ul>
+    </div>
 
     <hr>
 
-    <h3>Développeur Full-Stack | Freelance <span style="font-weight:normal; font-size:10pt;">Novembre 2025 – Janvier
-            2026</span></h3>
-    <p><strong>Projet : Plateforme E-commerce d'Outillage Industriel (En Ligne)</strong></p>
-    <ul>
-        <li>Développement et déploiement d'un site e-commerce pour la vente d'outillage industriel.</li>
-        <li>Implémentation de la gestion de produits, panier d'achat et fonctionnalités de paiement.</li>
-        <li>Construction d'un système logistique de livraison nationale (58 wilayas).</li>
-        <li>Création d'un système de clés de licence pour l'authentification des produits.</li>
-        <li>Optimisation des requêtes de base de données pour le suivi des stocks.</li>
-    </ul>
+    <div class="experience-item">
+        <h3>Développeur Full-Stack | Freelance <span style="font-weight:normal; font-size:10pt;">Novembre 2025 – Janvier
+                2026</span></h3>
+        <p><strong>Projet : Plateforme E-commerce d'Outillage Industriel (En Ligne)</strong></p>
+        <ul>
+            <li>Développement et déploiement d'un site e-commerce pour la vente d'outillage industriel.</li>
+            <li>Implémentation de la gestion de produits, panier d'achat et fonctionnalités de paiement.</li>
+            <li>Construction d'un système logistique de livraison nationale (58 wilayas).</li>
+            <li>Création d'un système de clés de licence pour l'authentification des produits.</li>
+            <li>Optimisation des requêtes de base de données pour le suivi des stocks.</li>
+        </ul>
+    </div>
 
     <hr>
 
     <h2>EDUCATION</h2>
 
-    <h3>Master en Technologies de l'Information | 2025 <span style="font-weight:normal;">Université de Boumerdès</span>
-    </h3>
-    <p><strong>Mémoire :</strong> « Détection de la fraude commerciale dans le secteur des télécommunications »</p>
+    <div class="experience-item">
+        <h3>Master en Technologies de l'Information | 2025 <span style="font-weight:normal;">Université de
+                Boumerdès</span>
+        </h3>
+        <p><strong>Mémoire :</strong> « Détection de la fraude commerciale dans le secteur des télécommunications »</p>
+    </div>
 
-    <h3>Licence en Systèmes d'Information | 2023 <span style="font-weight:normal;">Université de Boumerdès</span></h3>
-    <p><strong>Projet de Fin d'Études :</strong> Optimisation de Requêtes de Base de Données utilisant l'Algorithme de
-        Recuit Simulé</p>
-    <ul>
-        <li>Implémentation d'optimisation métaheuristique pour l'amélioration des performances PostgreSQL.</li>
-        <li>Optimisation du temps d'exécution de requêtes complexes via stratégies d'indexation.</li>
-    </ul>
+    <div class="experience-item">
+        <h3>Licence en Systèmes d'Information | 2023 <span style="font-weight:normal;">Université de Boumerdès</span>
+        </h3>
+        <p><strong>Projet de Fin d'Études :</strong> Optimisation de Requêtes de Base de Données utilisant l'Algorithme
+            de
+            Recuit Simulé</p>
+        <ul>
+            <li>Implémentation d'optimisation métaheuristique pour l'amélioration des performances PostgreSQL.</li>
+            <li>Optimisation du temps d'exécution de requêtes complexes via stratégies d'indexation.</li>
+        </ul>
+    </div>
 
     <hr>
 
-    <h2>RECHERCHE & PUBLICATIONS</h2>
-
-    <h3>Article de Conférence Publié | Décembre 2025 <span style="font-weight:normal;">Conférence IEEE</span></h3>
-    <p><strong>Titre :</strong> « Détection de Fraude Commerciale dans les Télécommunications utilisant des Approches
-        d'Apprentissage Profond »</p>
-    <p><strong>Contribution :</strong> Application de Deep Autoencoders pour la détection de fraude non supervisée dans
-        les données de transactions télécommunications.
-
-    </p>
+    <div class="section">
+        <h2>RECHERCHE & PUBLICATIONS</h2>
+        <h3>Article de Conférence Publié | Décembre 2025 <span style="font-weight:normal;">Conférence IEEE</span></h3>
+        <p><strong>Titre :</strong> « Détection de Fraude Commerciale dans les Télécommunications utilisant des
+            Approches
+            d'Apprentissage Profond »</p>
+        <p><strong>Contribution :</strong> Application de Deep Autoencoders pour la détection de fraude non supervisée
+            dans
+            les données de transactions télécommunications.</p>
+    </div>
 
     <hr>
 
     <h2>PROJETS TECHNIQUES</h2>
 
-    <h3>Agent Vocal IA pour l'Apprentissage des Langues | Août 2025 – Présent</h3>
-    <p>Construction d'un assistant vocal intelligent pour l'apprentissage de l'anglais.</p>
-    <ul>
-        <li>Phase de recherche de 5 mois axée sur la conception d'une architecture évolutive pour des systèmes temps
-            réel à haute concurrence.</li>
-        <li>Intégration d'API OpenAI, Google APIs (STT/TTS) et LiveKit.</li>
-        <li>Implémentation de Voice Activity Detection (VAD) et gestion du flux de conversation.</li>
-        <li>Développement d'une architecture cross-platform.</li>
-    </ul>
+    <div class="experience-item">
+        <h3>Agent Vocal IA pour l'Apprentissage des Langues | Août 2025 – Présent</h3>
+        <p>Construction d'un assistant vocal intelligent pour l'apprentissage de l'anglais.</p>
+        <ul>
+            <li>Phase de recherche de 5 mois axée sur la conception d'une architecture évolutive pour des systèmes temps
+                réel à haute concurrence.</li>
+            <li>Intégration d'API OpenAI, Google APIs (STT/TTS) et LiveKit.</li>
+            <li>Implémentation de Voice Activity Detection (VAD) et gestion du flux de conversation.</li>
+            <li>Développement d'une architecture cross-platform.</li>
+        </ul>
+    </div>
 
-    <h3>Développement d'Applications Mobiles | Projets Personnels</h3>
-    <p>Portfolio de développement Flutter incluant :</p>
-    <ul>
-        <li>Application météo avec intégration d'API.</li>
-        <li>Prototype de plateforme e-commerce.</li>
-        <li>Application de prise de notes.</li>
-        <li>Application de suivi d'habitudes avec analytiques.</li>
-    </ul>
+    <div class="experience-item">
+        <h3>Portfolio Neural Interactif | Janvier 2026</h3>
+        <p>Portfolio personnel bilingue avec visualisation dynamique du cerveau.</p>
+        <ul>
+            <li>Développement du site réactif avec Next.js 16, TypeScript et Tailwind CSS.</li>
+            <li>Implémentation d'interface utilisateur « Neurale » interactive avec Framer Motion.</li>
+            <li>Création d'un système de changement de langue en temps réel et génération de PDF.</li>
+        </ul>
+    </div>
+
+    <div class="experience-item">
+        <h3>Développement d'Applications Mobiles | Projets Personnels</h3>
+        <p>Portfolio de développement Flutter incluant :</p>
+        <ul>
+            <li>Application météo avec intégration d'API.</li>
+            <li>Prototype de plateforme e-commerce.</li>
+            <li>Application de prise de notes.</li>
+            <li>Application de suivi d'habitudes avec analytiques.</li>
+        </ul>
+    </div>
 
     <hr>
 
-    <h2>CERTIFICATIONS</h2>
-    <p><strong>LinkedIn Learning</strong></p>
-    <ul>
-        <li>Nettoyage de Données pour une Data Science Efficace</li>
-        <li>Concepts d'IA au Quotidien</li>
-    </ul>
+    <div class="section">
+        <h2>CERTIFICATIONS</h2>
+        <p><strong>LinkedIn Learning</strong></p>
+        <ul>
+            <li>Nettoyage de Données pour une Data Science Efficace</li>
+            <li>Concepts d'IA au Quotidien</li>
+        </ul>
+    </div>
 
     <hr>
 
-    <h2>LANGUAGES</h2>
-    <ul>
-        <li><strong>Arabe :</strong> Langue maternelle</li>
-        <li><strong>Anglais :</strong> Compétence professionnelle</li>
-        <li><strong>Français :</strong> Intermédiaire</li>
-    </ul>
+    <div class="section">
+        <h2>LANGUAGES</h2>
+        <ul>
+            <li><strong>Arabe :</strong> Langue maternelle</li>
+            <li><strong>Anglais :</strong> Compétence professionnelle</li>
+            <li><strong>Français :</strong> Intermédiaire</li>
+        </ul>
+    </div>
 
 </body>
 
