@@ -2,58 +2,63 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ============================================================
+   Design tokens — "Cool data-tech"
+   Deep slate navy + electric cyan signature, blue secondary.
+   Cyan is used sparingly (CTAs, active states, key numbers) so the
+   site reads precise and premium instead of "gamer RGB".
+   ============================================================ */
+
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 240 10% 3.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 240 10% 3.9%;
+    /* Light theme */
+    --background: 216 40% 97%; /* #F6F8FB */
+    --foreground: 222 47% 11%; /* #0F172A */
+    --card: 0 0% 100%; /* #FFFFFF */
+    --card-foreground: 222 47% 11%;
     --popover: 0 0% 100%;
-    --popover-foreground: 240 10% 3.9%;
-    --primary: 262 83% 58%;
-    /* Lighter in light mode? No, this is primary */
-    --primary-foreground: 0 0% 98%;
-    --secondary: 240 5% 96%;
-    --secondary-foreground: 240 5.9% 10%;
-    --muted: 240 4.8% 95.9%;
-    --muted-foreground: 240 3.8% 46.1%;
-    --accent: 262 83% 58%;
-    --accent-foreground: 0 0% 98%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 240 5.9% 90%;
-    --input: 240 5.9% 90%;
-    --ring: 262 83% 58%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 200 98% 39%; /* #0284C7 — darker cyan for contrast */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 33% 95%; /* #EEF2F7 */
+    --secondary-foreground: 222 47% 11%;
+    --muted: 214 33% 95%;
+    --muted-foreground: 215 19% 35%; /* #475569 */
+    --accent: 221 83% 53%; /* #2563EB */
+    --accent-foreground: 0 0% 100%;
+    --success: 158 64% 40%;
+    --success-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 28% 89%; /* #DCE3EC */
+    --input: 214 28% 89%;
+    --ring: 200 98% 39%;
     --radius: 0.75rem;
   }
 
   .dark {
-    --background: 0 0% 4%;
-    /* #0A0A0A */
-    --foreground: 0 0% 98%;
-    /* #FAFAFA */
-    --card: 240 6% 10%;
-    /* #18181B */
-    --card-foreground: 0 0% 98%;
-    --popover: 240 6% 10%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 262 83% 66%;
-    /* #8B5CF6 */
-    --primary-foreground: 0 0% 98%;
-    --secondary: 240 4% 16%;
-    /* #27272A */
-    --secondary-foreground: 0 0% 98%;
-    --muted: 240 4% 16%;
-    --muted-foreground: 240 5% 65%;
-    /* #A1A1AA */
-    --accent: 271 91% 65%;
-    /* #A855F7 */
-    --accent-foreground: 0 0% 98%;
-    --destructive: 0 62.8% 30.6%;
+    /* Dark theme (default) */
+    --background: 220 49% 8%; /* #0B1220 — deep slate navy */
+    --foreground: 214 32% 91%; /* #E2E8F0 */
+    --card: 220 43% 12%; /* #111A2B */
+    --card-foreground: 214 32% 91%;
+    --popover: 220 43% 12%;
+    --popover-foreground: 214 32% 91%;
+    --primary: 198 93% 60%; /* #38BDF8 — electric cyan */
+    --primary-foreground: 220 49% 8%; /* dark ink on cyan */
+    --secondary: 220 46% 14%; /* #131E33 */
+    --secondary-foreground: 214 32% 91%;
+    --muted: 220 46% 14%;
+    --muted-foreground: 215 20% 65%; /* #94A3B8 */
+    --accent: 217 91% 60%; /* #3B82F6 — blue, gradients/charts */
+    --accent-foreground: 220 49% 8%;
+    --success: 158 64% 52%; /* #34D399 */
+    --success-foreground: 220 49% 8%;
+    --destructive: 0 72% 55%;
     --destructive-foreground: 0 0% 98%;
-    --border: 240 4% 16%;
-    --input: 240 4% 16%;
-    --ring: 262 83% 66%;
+    --border: 217 33% 20%; /* steel border on navy */
+    --input: 217 33% 20%;
+    --ring: 198 93% 60%;
   }
 }
 
@@ -66,6 +71,11 @@
     @apply bg-background text-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
   }
+
+  ::selection {
+    background-color: hsl(var(--primary) / 0.28);
+    color: hsl(var(--foreground));
+  }
 }
 
 @layer utilities {
@@ -73,11 +83,61 @@
     @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-accent to-primary;
   }
 
+  /* Subtle engineering grid, tuned for both themes. */
   .bg-grid-white\/5 {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M0 0h40v40H0z' fill='none'/%3E%3Cpath d='M0 0v40M40 0v40M0 0h40M0 40h40' stroke='rgba(255,255,255,0.05)' stroke-width='1'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M0 0h40v40H0z' fill='none'/%3E%3Cpath d='M0 0v40M40 0v40M0 0h40M0 40h40' stroke='currentColor' stroke-opacity='0.06' stroke-width='1'/%3E%3C/svg%3E");
   }
 
   .animate-pulse-slow {
     animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  /* Faint cyan telemetry glow used behind key sections. */
+  .glow-primary {
+    background: radial-gradient(
+      circle at center,
+      hsl(var(--primary) / 0.18),
+      transparent 70%
+    );
+  }
+}
+
+/* ============================================================
+   Interactive brain — travelling signal pulses
+   Paths using .brain-pulse declare pathLength="300", so the dash
+   window below is normalised across every connection.
+   ============================================================ */
+@keyframes brain-signal {
+  0% {
+    stroke-dashoffset: 300;
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  82% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+.brain-pulse {
+  stroke-dasharray: 16 284;
+  animation: brain-signal 5.5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brain-pulse {
+    animation: none;
+    opacity: 0;
+  }
+
+  .animate-pulse,
+  .animate-pulse-slow,
+  .animate-spin {
+    animation: none;
   }
 }

@@ -1,6 +1,6 @@
 # ZAKARIA TOUMI
 
-**Data Scientist | Machine Learning Engineer | Software Developer**
+**Systems & Network Administrator | Full-Stack Developer | AI/ML Engineer**
 
 📧 zakaria.toumi.zt@gmail.com | 📱 0540 96 17 55  
 📍 Boumerdes, Algeria | 💼 [LinkedIn](https://www.linkedin.com/in/zakaria-toumi-447608170/) | 💻 [GitHub](https://github.com/ZakyTm) | 🌐 [Portfolio](https://zaky-tm.github.io/)
@@ -9,35 +9,41 @@
 
 ## PROFESSIONAL SUMMARY
 
-Data Scientist and Full-Stack Developer with a background in fraud detection systems and machine learning pipelines. Holds a Master's degree in Information Technology. Technical focus includes unsupervised deep learning, feature engineering, and end-to-end software development. Published researcher in deep learning applications for telecommunications fraud detection.
+Systems & Network Administrator and Full-Stack Developer with experience in infrastructure management, containerized deployments, automation pipelines, and machine learning systems. Holds a Master's degree in Information Technology. Technical focus includes Linux administration, Docker orchestration, network configuration, and end-to-end software development. Published researcher in deep learning applications for telecommunications fraud detection.
 
 ---
 
 ## TECHNICAL SKILLS
 
+**Systems & Network Administration**
+- **Operating Systems**: Linux (Debian/Ubuntu), Windows Server, cPanel/WHM
+- **Networking**: TCP/IP, DNS, DHCP, Firewall Configuration, VPN
+- **Containers**: Docker, Docker Compose, Container Orchestration
+- **Automation**: Bash Scripting, Python Automation, n8n Workflows, Telegram API
+
 **Machine Learning & AI**
 - **Deep Learning**: Deep Autoencoders, VAE, TensorFlow, PyTorch, Scikit-learn
 - **Unsupervised Learning**: One-Class SVM, Isolation Forest, K-means Clustering
 - **Model Analysis**: SHAP (explainability), UMAP (dimensionality reduction)
-- **Voice AI**: LiveKit, OpenAI API, Speech-to-Text (STT), Text-to-Speech (TTS), Voice Activity Detection (VAD)
+- **AI APIs**: Gemini API, OpenRouter API, OpenAI API, LiveKit Voice AI
 
 **Software Development**
-- **Programming**: Python (2+ years), JavaScript, C/C++, OCaml, Java
-- **Web Development**: React, Laravel (PHP), FastAPI, Flutter
-- **Database**: PostgreSQL, Query Optimization, Simulated Annealing Algorithm
-- **Tools**: Git, Docker, Linux Administration, Streamlit
+- **Programming**: Python, JavaScript/TypeScript, Bash, C/C++, Java
+- **Web Development**: React, Next.js, Laravel (PHP), FastAPI
+- **Database**: PostgreSQL, MySQL, SQL Optimization, Supabase
+- **DevOps**: Docker, Git, CI/CD, Vercel, Netlify
 
 **Development Practices**
 - API Development & Integration
 - Full-Stack Architecture
-- Data Structures & Algorithms
 - Workflow Automation (n8n)
+- Infrastructure as Code
 
 ---
 
 ## PROFESSIONAL EXPERIENCE
 
-### Data Scientist Intern | Djezzy Telecommunications
+### ML Engineer & Systems Intern | Djezzy Telecommunications
 **February 2025 – June 2025**
 
 **Project: Commercial Fraud Detection System**

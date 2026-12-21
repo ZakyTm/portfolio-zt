@@ -86,7 +86,7 @@ export default function About() {
                             <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-primary/20 via-transparent to-accent/20 blur-xl" />
 
                             {/* Main container */}
-                            <div className="relative rounded-3xl border border-white/10 bg-card/50 backdrop-blur-sm p-6 overflow-hidden">
+                            <div className="relative rounded-3xl border border-border/60 bg-card/50 backdrop-blur-sm p-6 overflow-hidden">
                                 <InteractiveAlgeriaMap />
                             </div>
                         </div>
@@ -113,7 +113,7 @@ export default function About() {
                             {highlights.map((item, i) => (
                                 <div
                                     key={i}
-                                    className="highlight-card p-4 rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm hover:border-primary/30 hover:bg-white/10 transition-all duration-300 group"
+                                    className="highlight-card p-4 rounded-xl border border-border/60 bg-card/60 backdrop-blur-sm hover:border-primary/30 hover:bg-card/90 transition-all duration-300 group"
                                 >
                                     <item.icon
                                         size={24}

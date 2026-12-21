@@ -61,7 +61,7 @@ export default function Skills() {
     }, []);
 
     return (
-        <section id="skills" ref={sectionRef} className="py-24 border-t border-white/5 bg-background relative overflow-hidden">
+        <section id="skills" ref={sectionRef} className="py-24 border-t border-border/40 bg-background relative overflow-hidden">
 
             {/* Background Glow */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-primary/10 blur-[120px] rounded-full opacity-30 pointer-events-none" />
@@ -82,7 +82,7 @@ export default function Skills() {
                         return (
                             <div
                                 key={i}
-                                className="skill-category p-6 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm hover:border-primary/30 transition-all duration-300"
+                                className="skill-category p-6 rounded-2xl border border-border/60 bg-card/60 backdrop-blur-sm hover:border-primary/30 transition-all duration-300"
                             >
                                 <div className={`inline-flex p-3 rounded-xl mb-4 ${config.color === "primary"
                                     ? "bg-primary/10 text-primary"

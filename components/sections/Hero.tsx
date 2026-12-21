@@ -101,7 +101,7 @@ export default function Hero() {
 
             // Subtle pulse on CTA
             gsap.to(".hero-button-primary", {
-                boxShadow: "0 0 30px rgba(168, 85, 247, 0.4)",
+                boxShadow: "0 0 30px rgba(56, 189, 248, 0.35)",
                 duration: 1.5,
                 ease: "power1.inOut",
                 repeat: -1,
@@ -135,6 +135,7 @@ export default function Hero() {
                                 src={hero.profileImage}
                                 alt={hero.name}
                                 fill
+                                sizes="(max-width: 768px) 144px, (max-width: 1024px) 176px, 208px"
                                 className="object-cover"
                                 priority
                             />
@@ -152,7 +153,7 @@ export default function Hero() {
                 {/* Text Content */}
                 <div className="z-10 max-w-4xl">
                     <p className="hero-greeting text-lg md:text-xl font-medium text-primary mb-4 tracking-wide uppercase opacity-0">
-                        Hello, I'm
+                        Hello, I&apos;m
                     </p>
 
                     {/* Animated Title with Typewriter Effect */}
@@ -212,7 +213,7 @@ export default function Hero() {
                             href={social.linkedin}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="hero-social p-3 rounded-full border border-white/10 bg-white/5 text-muted-foreground hover:bg-primary hover:text-white hover:border-primary transition-all duration-300 opacity-0"
+                            className="hero-social p-3 rounded-full border border-border/60 bg-card/60 text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-300 opacity-0"
                             aria-label="LinkedIn"
                         >
                             <Linkedin size={20} />
@@ -221,7 +222,7 @@ export default function Hero() {
                             href={social.github}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="hero-social p-3 rounded-full border border-white/10 bg-white/5 text-muted-foreground hover:bg-primary hover:text-white hover:border-primary transition-all duration-300 opacity-0"
+                            className="hero-social p-3 rounded-full border border-border/60 bg-card/60 text-muted-foreground hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-300 opacity-0"
                             aria-label="GitHub"
                         >
                             <Github size={20} />

@@ -42,7 +42,7 @@ export default function BlogPage() {
                                     href={`/blog/${post.slug}`}
                                     className="group"
                                 >
-                                    <article className="h-full p-6 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm hover:border-primary/50 hover:bg-white/10 transition-all duration-300">
+                                    <article className="h-full p-6 rounded-2xl border border-border/60 bg-card/60 backdrop-blur-sm hover:border-primary/50 hover:bg-card/90 transition-all duration-300">
                                         {/* Image placeholder */}
                                         {post.image && (
                                             <div className="w-full h-40 mb-4 rounded-xl bg-gradient-to-br from-primary/20 to-accent/20 overflow-hidden">

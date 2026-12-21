@@ -1,6 +1,6 @@
 # ZAKARIA TOUMI
 
-**Data Scientist | Ingénieur Machine Learning | Développeur Logiciel**
+**Administrateur Systèmes & Réseaux | Développeur Full-Stack | Ingénieur IA/ML**
 
 📧 zakaria.toumi.zt@gmail.com | 📱 0540 96 17 55
 📍 Boumerdès, Algérie | 💼 [LinkedIn](https://www.linkedin.com/in/zakaria-toumi-447608170/) | 💻 [GitHub](https://github.com/ZakyTm) | 🌐 [Portfolio](https://zaky-tm.github.io/)
@@ -9,35 +9,41 @@
 
 ## RÉSUMÉ PROFESSIONNEL
 
-Data Scientist et Développeur Full-Stack avec une expérience dans les systèmes de détection de fraude et les pipelines de machine learning. Titulaire d'un Master en Technologies de l'Information. Focus technique sur l'apprentissage profond non supervisé, l'ingénierie de caractéristiques et le développement logiciel complet. Chercheur publié sur les applications du deep learning pour la détection de fraude dans les télécommunications.
+Administrateur Systèmes & Réseaux et Développeur Full-Stack avec une expérience en gestion d'infrastructure, déploiements containerisés, pipelines d'automatisation et systèmes de machine learning. Titulaire d'un Master en Technologies de l'Information. Focus technique sur l'administration Linux, l'orchestration Docker, la configuration réseau et le développement logiciel complet. Chercheur publié sur les applications du deep learning pour la détection de fraude dans les télécommunications.
 
 ---
 
 ## COMPÉTENCES TECHNIQUES
 
+**Administration Systèmes & Réseaux**
+- **Systèmes d'exploitation** : Linux (Debian/Ubuntu), Windows Server, cPanel/WHM
+- **Réseau** : TCP/IP, DNS, DHCP, Configuration Pare-feu, VPN
+- **Conteneurs** : Docker, Docker Compose, Orchestration de Conteneurs
+- **Automatisation** : Scripts Bash, Automatisation Python, Workflows n8n, API Telegram
+
 **Machine Learning & IA**
 - **Deep Learning** : Deep Autoencoders, VAE, TensorFlow, PyTorch, Scikit-learn
 - **Apprentissage Non Supervisé** : One-Class SVM, Isolation Forest, K-means Clustering
 - **Analyse de Modèles** : SHAP (explicabilité), UMAP (réduction dimensionnelle)
-- **IA Vocale** : LiveKit, OpenAI API, Speech-to-Text (STT), Text-to-Speech (TTS), Voice Activity Detection (VAD)
+- **APIs IA** : API Gemini, API OpenRouter, API OpenAI, LiveKit Voice AI
 
 **Développement Logiciel**
-- **Programmation** : Python (2+ ans), JavaScript, C/C++, OCaml, Java
-- **Développement Web** : React, Laravel (PHP), FastAPI, Flutter
-- **Base de Données** : PostgreSQL, Optimisation de Requêtes, Algorithme de Recuit Simulé
-- **Outils** : Git, Docker, Administration Linux, Streamlit
+- **Programmation** : Python, JavaScript/TypeScript, Bash, C/C++, Java
+- **Développement Web** : React, Next.js, Laravel (PHP), FastAPI
+- **Base de Données** : PostgreSQL, MySQL, Optimisation SQL, Supabase
+- **DevOps** : Docker, Git, CI/CD, Vercel, Netlify
 
 **Pratiques de Développement**
 - Développement & Intégration d'API
 - Architecture Full-Stack
-- Structures de Données & Algorithmes
 - Automatisation de Workflows (n8n)
+- Infrastructure as Code
 
 ---
 
 ## EXPÉRIENCE PROFESSIONNELLE
 
-### Stagiaire Data Scientist | Djezzy Télécommunications
+### Stagiaire ML Engineer & Systèmes | Djezzy Télécommunications
 **Février 2025 – Juin 2025**
 
 **Projet : Système de Détection de Fraude Commerciale**

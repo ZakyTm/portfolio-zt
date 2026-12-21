@@ -34,7 +34,7 @@ export default function Projects() {
                         {content.projects.title}
                     </h2>
                     <p className="text-muted-foreground max-w-md mx-auto">
-                        From ML pipelines to production web apps — here are some projects I'm proud of.
+                        From ML pipelines to production web apps — here are some projects I&apos;m proud of.
                     </p>
                 </div>
 

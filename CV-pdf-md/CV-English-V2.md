@@ -1,15 +1,15 @@
 # ZAKARIA TOUMI
 
-**Data Scientist | Machine Learning Engineer | Software Developer**
+**Systems & Network Administrator | Full-Stack Developer | AI/ML Engineer**
 
 📧 zakaria.toumi.zt@gmail.com | 📱 0540 96 17 55  
-📍 Boumerdes, Algeria | 💼 [LinkedIn](#) | 💻 [GitHub](#)
+📍 Boumerdes, Algeria | 💼 [LinkedIn](https://www.linkedin.com/in/zakaria-toumi-447608170/) | 💻 [GitHub](https://github.com/ZakyTm)
 
 ---
 
 ## PROFESSIONAL SUMMARY
 
-Data Scientist and Full-Stack Developer specializing in fraud detection systems and machine learning pipelines. Master's graduate in Information Technology with experience in unsupervised deep learning, feature engineering, and end-to-end software development. Published researcher in deep learning applications for telecommunications fraud detection.
+Systems & Network Administrator and Full-Stack Developer specializing in infrastructure management, containerized deployments, and automation pipelines. Master's graduate in Information Technology with experience in unsupervised deep learning, feature engineering, and end-to-end software development. Published researcher in deep learning applications for telecommunications fraud detection.
 
 ---
 
@@ -37,7 +37,7 @@ Data Scientist and Full-Stack Developer specializing in fraud detection systems 
 
 ## PROFESSIONAL EXPERIENCE
 
-### Data Scientist Intern | Djezzy Telecommunications
+### ML Engineer & Systems Intern | Djezzy Telecommunications
 **January 2025 – May 2025**
 
 **Project: Commercial Fraud Detection System**

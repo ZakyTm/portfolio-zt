@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ZT monogram">
+  <rect width="64" height="64" rx="14" fill="#0B1220"/>
+  <path d="M13 17 H33 L13 39 H33" fill="none" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 17 H56 M48 17 V47" fill="none" stroke="#E2E8F0" stroke-width="5" stroke-linecap="round"/>
+</svg>

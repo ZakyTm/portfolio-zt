@@ -21,10 +21,10 @@ const contentByLanguage = {
             locationBadge: "ZT",
             animatedTitles: [
                 "Zakaria Toumi",
-                "Data Scientist",
-                "Software Engineer",
-                "Workflow Builder",
-                "Full Stack Developer",
+                "Systems & Network Administrator",
+                "Full-Stack Developer",
+                "Automation Engineer",
+                "AI/ML Engineer",
             ],
             description:
                 "Building full-stack applications and automation workflows. Experience with deep learning, autoencoder-based anomaly detection, and end-to-end software development.",
@@ -35,6 +35,8 @@ const contentByLanguage = {
             about: "About",
             skills: "Skills",
             work: "Work",
+            cortex: "Cortex",
+            atlas: "Atlas",
             blog: "Blog",
             contact: "Contact",
             resume: "Resume",
@@ -43,7 +45,7 @@ const contentByLanguage = {
             title: "About Me",
             subtitle: "Passionate about building intelligent systems",
             summary:
-                "Data Scientist and Full-Stack Developer specializing in fraud detection systems and machine learning pipelines. Master's graduate in Information Technology with experience in unsupervised deep learning, feature engineering, and end-to-end software development.",
+                "Systems & Network Administrator and Full-Stack Developer specializing in infrastructure management, containerized deployments, and automation workflows. Master's graduate in Information Technology with experience in Linux administration, Docker orchestration, network configuration, and end-to-end software development.",
         },
         skills: {
             title: "Skills",
@@ -95,7 +97,7 @@ const contentByLanguage = {
             },
             {
                 type: "work" as const,
-                title: "Data Scientist Intern",
+                title: "ML Engineer & Systems Intern",
                 organization: "Djezzy Telecommunications",
                 period: "Feb 2025 – Jun 2025",
                 description: "Commercial Fraud Detection System",
@@ -218,8 +220,88 @@ const contentByLanguage = {
         },
         meta: {
             title: "Zakaria Toumi | Full Stack Developer",
-            description: "Full Stack Developer specializing in React, Next.js, and automation workflows. Based in Algeria.",
-            keywords: ["Full Stack Developer", "Data Scientist", "React", "Next.js", "n8n", "Automation", "Algeria"],
+            description: "Systems & Network Administrator and Full-Stack Developer specializing in infrastructure, automation, and AI/ML. Based in Algeria.",
+            keywords: ["AI/ML Engineer", "Systems & Network Administrator", "React", "Next.js", "n8n", "Automation", "Algeria"],
+        },
+        command: {
+            open: "Open command menu",
+            placeholder: "Jump to a section or run a command…",
+            empty: "No matching commands.",
+            navigate: "Navigate",
+            actions: "Actions",
+            external: "External",
+            close: "Close",
+            hintClose: "ESC to close",
+            hintOpen: "CTRL K anywhere",
+            copyEmail: "Copy email address",
+            copied: "Email copied to clipboard",
+            themeDark: "Switch to dark",
+            themeLight: "Switch to light",
+            language: "Passer en français",
+            resume: "Open résumé",
+            cortex: "Cortex — 3D brain",
+            atlas: "Atlas — Algeria in 3D",
+            process: "How I work",
+        },
+        process: {
+            eyebrow: "Process",
+            title: "How I Work",
+            subtitle: "From first call to a system that runs itself",
+            intro: "Four stages, one thread: remove ambiguity until the next step becomes obvious.",
+            stageLabel: "Stage",
+            deliverables: "Deliverables",
+            autoOn: "Auto-advance on",
+            autoOff: "Auto-advance off",
+            stages: [
+                {
+                    id: "frame",
+                    label: "Frame",
+                    tagline: "Understand before building",
+                    description:
+                        "I sit with the problem first — the users, the data, the constraints and what success actually looks like. Most bad software is a well-built answer to the wrong question.",
+                    deliverables: [
+                        "Scope and success criteria",
+                        "Data and system audit",
+                        "Risk and assumption list",
+                    ],
+                },
+                {
+                    id: "architect",
+                    label: "Architect",
+                    tagline: "Decide the shape, not the details",
+                    description:
+                        "Schema, contracts, failure modes, deployment target. I draw the system before writing it, so the hard decisions happen on paper instead of in production.",
+                    deliverables: [
+                        "Data model and API contracts",
+                        "Infrastructure sketch",
+                        "Build plan in thin slices",
+                    ],
+                },
+                {
+                    id: "build",
+                    label: "Build",
+                    tagline: "Ship slices, not epics",
+                    description:
+                        "Thin vertical slices, typed end to end, demoed early. Every increment runs on its own so feedback arrives while the code is still easy to change.",
+                    deliverables: [
+                        "Working increments",
+                        "Typed API and UI layer",
+                        "Review and iteration loop",
+                    ],
+                },
+                {
+                    id: "operate",
+                    label: "Operate",
+                    tagline: "Automate the boring parts",
+                    description:
+                        "Deploy, monitor, alert, document, hand over. A project is finished when it can run without me — pipelines, automations and a runbook that someone else can follow.",
+                    deliverables: [
+                        "CI/CD pipeline",
+                        "n8n automations and alerts",
+                        "Runbook and handover",
+                    ],
+                },
+            ],
         },
         brainRegions: {
             frontal: { title: "Frontal Lobe", skill: "Problem Solving & Architecture", desc: "Logic, planning, and strategic system design" },
@@ -231,7 +313,7 @@ const contentByLanguage = {
         },
         brainUI: {
             heading: "Interactive Neural Portfolio",
-            instruction: "Hover over brain regions to explore skills",
+            instruction: "Hover or tap a region to see the skill behind it",
             cta: "Enter Portfolio",
         },
     },
@@ -244,10 +326,10 @@ const contentByLanguage = {
             locationBadge: "ZT",
             animatedTitles: [
                 "Zakaria Toumi",
-                "Data Scientist",
-                "Ingénieur Logiciel",
-                "Créateur de Workflows",
-                "Développeur Full Stack",
+                "Systems & Network Administrator",
+                "Développeur Full-Stack",
+                "Ingénieur Automatisation",
+                "Ingénieur IA/ML",
             ],
             description:
                 "Création d'applications full-stack et de workflows d'automatisation. Expérience en deep learning, détection d'anomalies par autoencodeur et développement logiciel complet.",
@@ -258,6 +340,8 @@ const contentByLanguage = {
             about: "À Propos",
             skills: "Compétences",
             work: "Projets",
+            cortex: "Cortex",
+            atlas: "Atlas",
             blog: "Blog",
             contact: "Contact",
             resume: "CV",
@@ -266,7 +350,7 @@ const contentByLanguage = {
             title: "À Propos",
             subtitle: "Passionné par la création de systèmes intelligents",
             summary:
-                "Data Scientist et Développeur Full-Stack spécialisé dans les systèmes de détection de fraude et les pipelines de machine learning. Diplômé de Master en Technologies de l'Information avec une expérience en apprentissage profond non supervisé.",
+                "Administrateur Systèmes & Réseaux et Développeur Full-Stack spécialisé dans la gestion d'infrastructure, les déploiements containerisés et les pipelines d'automatisation. Diplômé de Master en Technologies de l'Information avec une expérience en administration Linux et orchestration Docker.",
         },
         skills: {
             title: "Compétences",
@@ -318,7 +402,7 @@ const contentByLanguage = {
             },
             {
                 type: "work" as const,
-                title: "Stagiaire Data Scientist",
+                title: "Stagiaire ML Engineer & Systèmes",
                 organization: "Djezzy Télécommunications",
                 period: "Fév 2025 – Juin 2025",
                 description: "Système de Détection de Fraude Commerciale",
@@ -441,8 +525,88 @@ const contentByLanguage = {
         },
         meta: {
             title: "Zakaria Toumi | Développeur Full Stack",
-            description: "Développeur Full Stack spécialisé en React, Next.js et workflows d'automatisation. Basé en Algérie.",
-            keywords: ["Développeur Full Stack", "Data Scientist", "React", "Next.js", "n8n", "Automatisation", "Algérie"],
+            description: "Administrateur Systèmes & Réseaux et Développeur Full-Stack spécialisé en infrastructure, automatisation et IA/ML. Basé en Algérie.",
+            keywords: ["Ingénieur IA/ML", "Systems & Network Administrator", "React", "Next.js", "n8n", "Automatisation", "Algérie"],
+        },
+        command: {
+            open: "Ouvrir le menu de commandes",
+            placeholder: "Aller à une section ou lancer une commande…",
+            empty: "Aucune commande correspondante.",
+            navigate: "Navigation",
+            actions: "Actions",
+            external: "Externe",
+            close: "Fermer",
+            hintClose: "ESC pour fermer",
+            hintOpen: "CTRL K partout",
+            copyEmail: "Copier l'adresse e-mail",
+            copied: "E-mail copié",
+            themeDark: "Passer en sombre",
+            themeLight: "Passer en clair",
+            language: "Switch to English",
+            resume: "Ouvrir le CV",
+            cortex: "Cortex — cerveau 3D",
+            atlas: "Atlas — Algérie en 3D",
+            process: "Ma méthode",
+        },
+        process: {
+            eyebrow: "Méthode",
+            title: "Ma Méthode",
+            subtitle: "Du premier appel à un système qui tourne seul",
+            intro: "Quatre étapes, un fil conducteur : réduire l'ambiguïté jusqu'à ce que la suite devienne évidente.",
+            stageLabel: "Étape",
+            deliverables: "Livrables",
+            autoOn: "Défilement auto activé",
+            autoOff: "Défilement auto désactivé",
+            stages: [
+                {
+                    id: "frame",
+                    label: "Cadrer",
+                    tagline: "Comprendre avant de construire",
+                    description:
+                        "Je commence par le problème — les utilisateurs, les données, les contraintes et ce que « réussi » veut dire. La plupart des mauvais logiciels sont une bonne réponse à la mauvaise question.",
+                    deliverables: [
+                        "Périmètre et critères de succès",
+                        "Audit des données et du système",
+                        "Liste des risques et hypothèses",
+                    ],
+                },
+                {
+                    id: "architect",
+                    label: "Architecturer",
+                    tagline: "Décider la forme, pas les détails",
+                    description:
+                        "Schéma, contrats, modes de défaillance, cible de déploiement. Je dessine le système avant de l'écrire, pour que les décisions difficiles se prennent sur papier plutôt qu'en production.",
+                    deliverables: [
+                        "Modèle de données et contrats d'API",
+                        "Schéma d'infrastructure",
+                        "Plan de construction en tranches",
+                    ],
+                },
+                {
+                    id: "build",
+                    label: "Construire",
+                    tagline: "Livrer des tranches, pas des épopées",
+                    description:
+                        "Des tranches verticales fines, typées de bout en bout, démontrées tôt. Chaque incrément tourne seul, donc le retour arrive pendant que le code est encore facile à changer.",
+                    deliverables: [
+                        "Incréments fonctionnels",
+                        "Couche API et UI typée",
+                        "Boucle de revue et d'itération",
+                    ],
+                },
+                {
+                    id: "operate",
+                    label: "Exploiter",
+                    tagline: "Automatiser ce qui est ennuyeux",
+                    description:
+                        "Déployer, surveiller, alerter, documenter, transmettre. Un projet est terminé quand il peut tourner sans moi — pipelines, automatisations et un runbook que quelqu'un d'autre peut suivre.",
+                    deliverables: [
+                        "Pipeline CI/CD",
+                        "Automatisations et alertes n8n",
+                        "Runbook et passation",
+                    ],
+                },
+            ],
         },
         brainRegions: {
             frontal: { title: "Lobe Frontal", skill: "Résolution de Problèmes & Architecture", desc: "Logique, planification et conception stratégique" },
@@ -454,7 +618,7 @@ const contentByLanguage = {
         },
         brainUI: {
             heading: "Portfolio Neural Interactif",
-            instruction: "Survolez les régions du cerveau pour explorer les compétences",
+            instruction: "Survolez ou touchez une région pour révéler la compétence",
             cta: "Entrer dans le Portfolio",
         },
     },

@@ -34,9 +34,9 @@ export function ProjectCard({
         whileHover={{ scale: 1.02 }}
         transition={{ duration: 0.2, ease: "easeOut" }}
         className={cn(
-          "rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm p-6 overflow-hidden flex flex-col h-full project-card opacity-0",
+          "rounded-xl border border-border/60 bg-card/60 backdrop-blur-sm p-6 overflow-hidden flex flex-col h-full project-card opacity-0",
           "transition-all duration-300",
-          "hover:border-primary/30 hover:bg-white/10 hover:shadow-lg hover:shadow-primary/10 group",
+          "hover:border-primary/30 hover:bg-card/90 hover:shadow-lg hover:shadow-primary/10 group",
           className
         )}
         {...props}
@@ -52,9 +52,9 @@ export function ProjectCard({
       whileHover={{ scale: 1.02 }}
       transition={{ duration: 0.2, ease: "easeOut" }}
       className={cn(
-        "rounded-xl border border-white/10 bg-white/5 backdrop-blur-sm p-6 overflow-hidden flex flex-col h-full project-card opacity-0",
+        "rounded-xl border border-border/60 bg-card/60 backdrop-blur-sm p-6 overflow-hidden flex flex-col h-full project-card opacity-0",
         "transition-all duration-300",
-        "hover:border-primary/30 hover:bg-white/10 hover:shadow-lg hover:shadow-primary/10 group",
+        "hover:border-primary/30 hover:bg-card/90 hover:shadow-lg hover:shadow-primary/10 group",
         className
       )}
       {...props}
@@ -77,7 +77,7 @@ export function ProjectCard({
       {tags && (
         <div className="flex flex-wrap gap-2 mb-4">
           {tags.map(tag => (
-            <span key={tag} className="text-xs px-2 py-1 rounded-md bg-white/5 text-muted-foreground border border-white/10">
+            <span key={tag} className="text-xs px-2 py-1 rounded-md bg-card/60 text-muted-foreground border border-border/60">
               {tag}
             </span>
           ))}
@@ -85,7 +85,7 @@ export function ProjectCard({
       )}
 
       {/* Links */}
-      <div className="flex gap-3 mt-auto pt-4 border-t border-white/10">
+      <div className="flex gap-3 mt-auto pt-4 border-t border-border/60">
         {link && link !== "#" && (
           <a
             href={link}

@@ -1,0 +1,477 @@
+/* CORTEX / TEARDOWN — HUD skin over the teardown kit. */
+
+:root {
+    --bg: #070d16;
+    --fg: #e2e8f0;
+    --dim: rgba(226, 232, 240, 0.62);
+    --mute: rgba(226, 232, 240, 0.38);
+    --faint: rgba(226, 232, 240, 0.12);
+    --line: rgba(148, 197, 225, 0.16);
+    --panel: rgba(9, 18, 30, 0.78);
+    --accent: #38bdf8;
+    --top: 0rem;
+    --bot: 0rem;
+}
+
+html,
+body {
+    background: var(--bg);
+}
+
+#app {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+#gl {
+    touch-action: none;
+    cursor: grab;
+}
+
+#gl:active {
+    cursor: grabbing;
+}
+
+.b-hud {
+    pointer-events: none;
+    color: var(--fg);
+}
+
+.b-glow {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+        radial-gradient(46% 52% at 54% 48%, rgba(56, 189, 248, 0.1), transparent 70%),
+        radial-gradient(80% 70% at 50% 50%, rgba(8, 20, 34, 0.2), rgba(4, 9, 16, 0.85) 92%);
+}
+
+/* ---------------------------------------------------------------- header --- */
+
+.b-hdr {
+    position: absolute;
+    left: 34px;
+    right: 34px;
+    top: 26px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    z-index: 4;
+}
+
+.b-mark {
+    font-family: Inter, sans-serif;
+    font-weight: 800;
+    font-size: 21px;
+    letter-spacing: -0.02em;
+    color: var(--fg);
+}
+
+.b-brand {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    font-size: 11px;
+    letter-spacing: 0.26em;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.b-brand span {
+    color: var(--mute);
+    letter-spacing: 0.2em;
+    font-weight: 400;
+}
+
+.b-kicker {
+    margin-left: auto;
+    font-size: 9.5px;
+    letter-spacing: 0.24em;
+    color: var(--mute);
+    padding: 7px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: rgba(9, 18, 30, 0.55);
+    backdrop-filter: blur(8px);
+}
+
+.b-back {
+    pointer-events: auto;
+    font: inherit;
+    font-size: 9.5px;
+    letter-spacing: 0.18em;
+    color: var(--dim);
+    background: rgba(9, 18, 30, 0.55);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 7px 13px;
+    cursor: pointer;
+    transition: color 180ms ease, border-color 180ms ease;
+}
+
+.b-back:hover {
+    color: var(--accent);
+    border-color: rgba(56, 189, 248, 0.5);
+}
+
+.b-link {
+    text-decoration: none;
+    color: var(--accent);
+    border-color: rgba(56, 189, 248, 0.4);
+}
+
+/* ----------------------------------------------------------------- intro --- */
+
+.b-intro {
+    position: absolute;
+    left: 34px;
+    top: 108px;
+    max-width: 330px;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.b-intro h1 {
+    margin: 0;
+    font-family: Inter, sans-serif;
+    font-weight: 600;
+    font-size: clamp(26px, 2.5vw, 38px);
+    line-height: 1.04;
+    letter-spacing: -0.035em;
+    color: var(--fg);
+}
+
+.b-intro p {
+    margin: 12px 0 0;
+    font-size: 11.5px;
+    line-height: 1.65;
+    color: var(--dim);
+    max-width: 300px;
+    font-family: Inter, sans-serif;
+}
+
+/* ------------------------------------------------------------------ rail --- */
+
+.b-rail {
+    position: absolute;
+    right: 34px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    z-index: 4;
+    pointer-events: auto;
+}
+
+.b-rail-btn {
+    display: grid;
+    grid-template-columns: 26px 108px 22px;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 10px 9px 8px;
+    background: transparent;
+    border: 0;
+    border-right: 1px solid var(--line);
+    color: var(--mute);
+    cursor: pointer;
+    text-align: left;
+    transition: color 200ms ease, border-color 200ms ease, background 200ms ease;
+}
+
+.b-rail-btn .b-i {
+    font-size: 8.5px;
+    letter-spacing: 0.12em;
+    opacity: 0.7;
+}
+
+.b-rail-btn .b-n {
+    font-size: 10px;
+    letter-spacing: 0.16em;
+}
+
+.b-rail-btn .b-d {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: transparent;
+    border: 1px solid currentColor;
+    justify-self: end;
+    transition: background 200ms ease;
+}
+
+.b-rail-btn:hover {
+    color: var(--fg);
+    background: rgba(56, 189, 248, 0.05);
+}
+
+.b-rail-btn.active {
+    color: var(--accent);
+    border-right-color: var(--accent);
+    background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.09));
+}
+
+.b-rail-btn.active .b-d {
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+/* ------------------------------------------------------------------ card --- */
+
+.b-card {
+    position: absolute;
+    left: 34px;
+    bottom: 84px;
+    width: 320px;
+    padding: 18px 18px 16px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--panel);
+    backdrop-filter: blur(14px);
+    z-index: 4;
+    pointer-events: none;
+    transition: border-color 300ms ease;
+}
+
+.b-card-k {
+    font-size: 8.5px;
+    letter-spacing: 0.26em;
+    color: var(--accent);
+    opacity: 0.85;
+}
+
+.b-card-t {
+    margin-top: 8px;
+    font-family: Inter, sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--fg);
+}
+
+.b-card-s {
+    margin-top: 3px;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+    text-transform: uppercase;
+    min-height: 12px;
+}
+
+.b-card-d {
+    margin-top: 9px;
+    font-family: Inter, sans-serif;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--dim);
+}
+
+.b-card-m {
+    display: flex;
+    gap: 26px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+}
+
+.b-card-m span {
+    display: block;
+    font-size: 8px;
+    letter-spacing: 0.2em;
+    color: var(--mute);
+}
+
+.b-card-m b {
+    display: block;
+    margin-top: 5px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    color: var(--fg);
+}
+
+/* ----------------------------------------------------------------- tools --- */
+
+.b-tools {
+    position: absolute;
+    right: 34px;
+    bottom: 84px;
+    display: flex;
+    gap: 6px;
+    z-index: 4;
+    pointer-events: auto;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    max-width: 430px;
+}
+
+.b-tool {
+    font: inherit;
+    font-size: 8.5px;
+    letter-spacing: 0.18em;
+    color: var(--dim);
+    background: rgba(9, 18, 30, 0.6);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: color 180ms ease, border-color 180ms ease, background 180ms ease;
+}
+
+.b-tool:hover {
+    color: var(--fg);
+    border-color: rgba(56, 189, 248, 0.45);
+}
+
+.b-tool.on {
+    color: #041019;
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.b-tool.ghost {
+    border-color: transparent;
+    color: var(--mute);
+}
+
+/* ------------------------------------------------------------------ hint --- */
+
+.b-hint {
+    position: absolute;
+    left: 50%;
+    bottom: 22px;
+    transform: translateX(-50%);
+    font-size: 8.5px;
+    letter-spacing: 0.22em;
+    color: var(--mute);
+    white-space: nowrap;
+    z-index: 3;
+}
+
+/* ------------------------------------------------------------ responsive --- */
+
+@media (max-width: 900px) {
+    .b-hdr {
+        left: 18px;
+        right: 18px;
+        top: 16px;
+        gap: 10px;
+    }
+
+    .b-kicker {
+        display: none;
+    }
+
+    .b-brand span {
+        display: none;
+    }
+
+    .b-back {
+        white-space: nowrap;
+        padding: 6px 9px;
+        font-size: 8.5px;
+    }
+
+    .b-intro {
+        left: 18px;
+        top: 64px;
+        right: 18px;
+        max-width: none;
+    }
+
+    .b-intro h1 {
+        font-size: clamp(22px, 6vw, 30px);
+    }
+
+    .b-intro p {
+        max-width: 320px;
+        font-size: 11px;
+    }
+
+    .b-rail {
+        left: 18px;
+        right: 18px;
+        top: auto;
+        bottom: 204px;
+        transform: none;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .b-rail-btn {
+        grid-template-columns: auto;
+        gap: 0;
+        padding: 7px 10px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: rgba(9, 18, 30, 0.55);
+    }
+
+    .b-rail-btn .b-i,
+    .b-rail-btn .b-d {
+        display: none;
+    }
+
+    .b-rail-btn .b-n {
+        font-size: 8.5px;
+        letter-spacing: 0.1em;
+    }
+
+    .b-rail-btn.active {
+        border-color: var(--accent);
+        background: rgba(56, 189, 248, 0.16);
+    }
+
+    .b-card {
+        left: 18px;
+        right: 18px;
+        bottom: 14px;
+        width: auto;
+        padding: 14px;
+        border-radius: 14px;
+    }
+
+    .b-card-t {
+        font-size: 17px;
+    }
+
+    .b-card-d {
+        font-size: 10.5px;
+    }
+
+    .b-card-m {
+        margin-top: 10px;
+        padding-top: 9px;
+        gap: 20px;
+    }
+
+    .b-tools {
+        right: 18px;
+        bottom: 148px;
+        left: 18px;
+        max-width: none;
+        justify-content: flex-start;
+    }
+
+    .b-tool {
+        padding: 6px 9px;
+        font-size: 8px;
+    }
+
+    .b-hint {
+        display: none;
+    }
+
+    .b-card-m {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .b-tool,
+    .b-rail-btn,
+    .b-back {
+        transition: none;
+    }
+}

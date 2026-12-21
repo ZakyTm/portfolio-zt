@@ -94,7 +94,7 @@ export default function Experience() {
                 {/* Zigzag Timeline */}
                 <div ref={timelineContainerRef} className="max-w-5xl mx-auto relative">
                     {/* Center line - visible on md+ screens */}
-                    <div className="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-[2px] bg-white/10 rounded-full" />
+                    <div className="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-[2px] bg-border/60 rounded-full" />
 
                     {/* Progress bar overlay */}
                     <div
@@ -104,7 +104,7 @@ export default function Experience() {
                     />
 
                     {/* Mobile: left line */}
-                    <div className="md:hidden absolute left-6 top-0 bottom-0 w-[2px] bg-white/10 rounded-full" />
+                    <div className="md:hidden absolute left-6 top-0 bottom-0 w-[2px] bg-border/60 rounded-full" />
 
                     <div className="space-y-12">
                         {experience.map((item: ExperienceItem, i: number) => {
@@ -149,8 +149,8 @@ export default function Experience() {
                                         isLeft ? "md:pr-12 md:text-right" : "md:order-2 md:pl-12"
                                     )}>
                                         <div className={cn(
-                                            "p-6 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm hover:border-white/20 transition-all duration-300",
-                                            "hover:bg-white/10"
+                                            "p-6 rounded-2xl border border-border/60 bg-card/60 backdrop-blur-sm hover:border-border transition-all duration-300",
+                                            "hover:bg-card/80"
                                         )}>
                                             <div className={cn(
                                                 "flex flex-wrap items-center gap-3 mb-2",

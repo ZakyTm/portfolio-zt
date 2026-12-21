@@ -36,7 +36,7 @@ function TooltipPortal({ tooltip }: { tooltip: TooltipData }) {
 
     return createPortal(
         <div
-            className="fixed pointer-events-none px-3 py-2 rounded-lg bg-black/95 border border-white/20 backdrop-blur-sm shadow-2xl"
+            className="fixed pointer-events-none px-3 py-2 rounded-lg bg-popover/95 border border-border/60 backdrop-blur-sm shadow-2xl"
             style={{
                 left: tooltip.x,
                 top: tooltip.y - 60,
@@ -44,8 +44,8 @@ function TooltipPortal({ tooltip }: { tooltip: TooltipData }) {
                 transform: "translateX(-50%)",
             }}
         >
-            <p className="text-white font-medium text-sm whitespace-nowrap">{tooltip.name}</p>
-            <p className="text-purple-400 text-xs">
+            <p className="text-popover-foreground font-medium text-sm whitespace-nowrap">{tooltip.name}</p>
+            <p className="text-primary text-xs">
                 {tooltip.clients > 0
                     ? `${tooltip.clients} client${tooltip.clients > 1 ? "s" : ""}`
                     : "No clients yet"}
@@ -89,18 +89,18 @@ export default function InteractiveAlgeriaMap() {
                     // Base styling
                     path.style.transition = "all 0.3s ease";
                     path.style.cursor = "pointer";
-                    path.style.stroke = "rgba(255,255,255,0.2)";
+                    path.style.stroke = "rgba(148, 163, 184, 0.35)";
                     path.style.strokeWidth = "2";
 
                     // Determine fill color
                     if (id && residenceWilayas.includes(id)) {
-                        // Red for residence wilayas
-                        path.style.fill = "rgba(239, 68, 68, 0.8)"; // red-500
+                        // Blue accent for residence wilayas
+                        path.style.fill = "rgba(59, 130, 246, 0.85)"; // accent blue
                     } else if (id && clientData[id]) {
                         // Gradient based on client count
                         const clients = clientData[id].clients;
                         const intensity = Math.min(clients / 15, 1);
-                        path.style.fill = `rgba(168, 85, 247, ${0.3 + intensity * 0.5})`; // purple with intensity
+                        path.style.fill = `rgba(56, 189, 248, ${0.3 + intensity * 0.5})`; // cyan with intensity
                     } else {
                         // Default gray
                         path.style.fill = "rgba(100, 116, 139, 0.3)";
@@ -114,11 +114,11 @@ export default function InteractiveAlgeriaMap() {
 
                         // Highlight on hover
                         if (pathId && residenceWilayas.includes(pathId)) {
-                            target.style.fill = "rgba(239, 68, 68, 1)";
+                            target.style.fill = "rgba(59, 130, 246, 1)";
                         } else {
-                            target.style.fill = "rgba(168, 85, 247, 0.8)";
+                            target.style.fill = "rgba(56, 189, 248, 0.85)";
                         }
-                        target.style.stroke = "rgba(255,255,255,0.8)";
+                        target.style.stroke = "rgba(56, 189, 248, 0.9)";
                         target.style.strokeWidth = "3";
 
                         // Show tooltip with viewport coordinates
@@ -149,15 +149,15 @@ export default function InteractiveAlgeriaMap() {
 
                         // Reset to original colors
                         if (pathId && residenceWilayas.includes(pathId)) {
-                            target.style.fill = "rgba(239, 68, 68, 0.8)";
+                            target.style.fill = "rgba(59, 130, 246, 0.85)";
                         } else if (pathId && clientData[pathId]) {
                             const clients = clientData[pathId].clients;
                             const intensity = Math.min(clients / 15, 1);
-                            target.style.fill = `rgba(168, 85, 247, ${0.3 + intensity * 0.5})`;
+                            target.style.fill = `rgba(56, 189, 248, ${0.3 + intensity * 0.5})`;
                         } else {
                             target.style.fill = "rgba(100, 116, 139, 0.3)";
                         }
-                        target.style.stroke = "rgba(255,255,255,0.2)";
+                        target.style.stroke = "rgba(148, 163, 184, 0.35)";
                         target.style.strokeWidth = "2";
 
                         setTooltip((prev) => ({ ...prev, visible: false }));
@@ -200,11 +200,11 @@ export default function InteractiveAlgeriaMap() {
                 {/* Legend */}
                 <div className="flex justify-center gap-6 mt-4 text-sm">
                     <div className="flex items-center gap-2">
-                        <div className="w-4 h-4 rounded bg-red-500" />
+                        <div className="w-4 h-4 rounded bg-accent" />
                         <span className="text-muted-foreground">My Location</span>
                     </div>
                     <div className="flex items-center gap-2">
-                        <div className="w-4 h-4 rounded bg-purple-500" />
+                        <div className="w-4 h-4 rounded bg-primary" />
                         <span className="text-muted-foreground">Clients</span>
                     </div>
                 </div>

@@ -65,13 +65,13 @@ const mdxComponents = {
     ),
     code: (props: React.HTMLAttributes<HTMLElement>) => (
         <code
-            className="bg-white/10 px-2 py-1 rounded text-sm font-mono text-primary"
+            className="bg-card/70 border border-border/60 px-2 py-1 rounded text-sm font-mono text-primary"
             {...props}
         />
     ),
     pre: (props: React.HTMLAttributes<HTMLPreElement>) => (
         <pre
-            className="bg-white/5 border border-white/10 rounded-lg p-4 overflow-x-auto my-4"
+            className="bg-card/60 border border-border/60 rounded-lg p-4 overflow-x-auto my-4"
             {...props}
         />
     ),
@@ -126,7 +126,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                         </p>
 
                         {/* Meta */}
-                        <div className="flex items-center gap-6 text-sm text-muted-foreground/70 pb-8 border-b border-white/10">
+                        <div className="flex items-center gap-6 text-sm text-muted-foreground/70 pb-8 border-b border-border/60">
                             <span className="flex items-center gap-2">
                                 <Calendar size={14} />
                                 {new Date(post.date).toLocaleDateString("en-US", {
@@ -143,7 +143,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     </header>
 
                     {/* Content */}
-                    <div className="prose prose-invert max-w-none">
+                    <div className="prose dark:prose-invert max-w-none prose-headings:font-serif prose-headings:tracking-tight prose-a:text-primary prose-a:no-underline hover:prose-a:underline prose-strong:text-foreground prose-code:text-primary prose-code:before:content-none prose-code:after:content-none prose-pre:bg-card prose-pre:border prose-pre:border-border/60 prose-blockquote:border-primary/40 prose-blockquote:text-muted-foreground prose-li:marker:text-primary">
                         <MDXRemote source={post.content} components={mdxComponents} />
                     </div>
                 </div>
