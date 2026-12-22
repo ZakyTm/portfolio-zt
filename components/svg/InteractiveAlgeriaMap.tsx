@@ -64,7 +64,6 @@ export default function InteractiveAlgeriaMap() {
         clients: 0,
         visible: false,
     });
-    const [isLoaded, setIsLoaded] = useState(false);
 
     useEffect(() => {
         // Load and modify the SVG
@@ -84,7 +83,6 @@ export default function InteractiveAlgeriaMap() {
                 const paths = svg.querySelectorAll("path");
                 paths.forEach((path) => {
                     const id = path.getAttribute("id");
-                    const latinName = path.getAttribute("data-name-latin") || "";
 
                     // Base styling
                     path.style.transition = "all 0.3s ease";
@@ -181,7 +179,6 @@ export default function InteractiveAlgeriaMap() {
                     }
                 );
 
-                setIsLoaded(true);
             });
     }, []);
 

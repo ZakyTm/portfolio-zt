@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
-import { GraduationCap, FileText, Award } from "lucide-react";
+import { GraduationCap } from "lucide-react";
 import InteractiveAlgeriaMap from "@/components/svg/InteractiveAlgeriaMap";
 
 import { useLanguage } from "@/components/providers/LanguageProvider";

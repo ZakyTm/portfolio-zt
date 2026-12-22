@@ -6,13 +6,6 @@ import { Brain, Code2, Mic, Workflow } from "lucide-react";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { getContent } from "@/lib/content";
 
-interface SkillCategory {
-    icon: React.ElementType;
-    title: string;
-    color: string;
-    skills: string[];
-}
-
 // Mapped structure to preserve icons and layout colors
 // Data is now fetched from content.ts
 // We use a mapping array to associate icons/colors with the index of the category from content

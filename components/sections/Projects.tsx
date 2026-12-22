@@ -4,7 +4,6 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ProjectCard } from "@/components/ui/ProjectCard";
 import { staggerReveal } from "@/lib/animations/gsapAnimations";
-import { ExternalLink, Github } from "lucide-react";
 
 // Projects are now fetched dynamically from content.ts
 
@@ -39,7 +38,7 @@ export default function Projects() {
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                    {content.projectsItems?.map((project, i) => (
+                    {content.projectsItems?.map((project) => (
                         <ProjectCard
                             key={project.id}
                             title={project.title}
@@ -48,7 +47,6 @@ export default function Projects() {
                             category={project.category}
                             link={project.link}
                             github={project.github}
-                            index={i}
                         />
                     ))}
                 </div>

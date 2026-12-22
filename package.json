@@ -1,18 +1,19 @@
 {
-  "name": "cv-updated",
+  "name": "portfolio-zt",
   "version": "1.0.0",
-  "description": "",
+  "description": "Zakaria Toumi's portfolio — Next.js 16, TypeScript, Tailwind, GSAP and Three.js.",
   "main": "index.js",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "generate-cv": "npx md-to-pdf \"CV-pdf-md/CV-English-V2.md\" \"CV-pdf-md/CV-French-V2.md\" --stylesheet \"CV-pdf-md/cv-style.css\""
+    "generate-cv": "npx md-to-pdf \"CV-pdf-md/CV-English-V2.md\" \"CV-pdf-md/CV-French-V2.md\" --stylesheet \"CV-pdf-md/cv-style.css\"",
+    "typecheck": "tsc --noEmit"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Zakaria Toumi",
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",

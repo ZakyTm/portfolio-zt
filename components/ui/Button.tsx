@@ -7,14 +7,13 @@ import { cn } from "@/lib/utils";
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
     variant?: "default" | "secondary" | "outline" | "ghost" | "destructive";
     size?: "default" | "sm" | "lg" | "icon";
-    asChild?: boolean;
 }
 
 // Framer Motion button wrapper
 const MotionButton = motion.button;
 
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps & HTMLMotionProps<"button">>(
-    ({ className, variant = "default", size = "default", asChild = false, ...props }, ref) => {
+    ({ className, variant = "default", size = "default", ...props }, ref) => {
 
         const variants = {
             default: "bg-primary text-primary-foreground hover:bg-primary/90",

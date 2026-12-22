@@ -11,7 +11,6 @@ interface ProjectCardProps extends HTMLMotionProps<"div"> {
   category?: string;
   link?: string;
   github?: string;
-  index?: number;
 }
 
 export function ProjectCard({
@@ -23,7 +22,6 @@ export function ProjectCard({
   category,
   link,
   github,
-  index,
   ...props
 }: ProjectCardProps) {
 

@@ -6,7 +6,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
 export const metadata = {
-    title: "Blog | Zakaria Toumi",
+    title: "Blog",
     description: "Thoughts on technology, development, and interesting discoveries.",
 };
 
