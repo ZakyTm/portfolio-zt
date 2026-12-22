@@ -14,6 +14,11 @@ export default function ThreeBackground() {
         let animId: number;
         let disposed = false;
 
+        // Respect reduced-motion: leave the canvas empty instead of animating.
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            return;
+        }
+
         async function init() {
             const THREE = await import("three");
             if (disposed || !canvasRef.current) return;
@@ -25,7 +30,7 @@ export default function ThreeBackground() {
                 antialias: true,
             });
             renderer.setSize(window.innerWidth, window.innerHeight);
-            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
 
             const scene = new THREE.Scene();
             const camera = new THREE.PerspectiveCamera(
@@ -137,7 +142,10 @@ export default function ThreeBackground() {
 
             // ── Animation loop ──
             const MAX_DIST = 2.0;
+            let paused = false;
+
             function animate() {
+                if (paused) return;
                 animId = requestAnimationFrame(animate);
                 const pos = pointGeo.attributes.position.array as Float32Array;
 
@@ -183,6 +191,18 @@ export default function ThreeBackground() {
 
             animate();
 
+            // ── Pause when the tab is hidden to save battery / CPU ──
+            const onVisibility = () => {
+                if (document.hidden) {
+                    paused = true;
+                    cancelAnimationFrame(animId);
+                } else if (paused) {
+                    paused = false;
+                    animate();
+                }
+            };
+            document.addEventListener("visibilitychange", onVisibility);
+
             // ── Resize ──
             const onResize = () => {
                 camera.aspect = window.innerWidth / window.innerHeight;
@@ -194,7 +214,9 @@ export default function ThreeBackground() {
             // Cleanup
             return () => {
                 observer.disconnect();
+                document.removeEventListener("visibilitychange", onVisibility);
                 window.removeEventListener("resize", onResize);
+                paused = true;
                 cancelAnimationFrame(animId);
                 renderer.dispose();
                 pointGeo.dispose();

@@ -15,6 +15,10 @@ export default function Hero() {
     const { language } = useLanguage();
     const content = getContent(language);
     const { hero, social } = content;
+    const longestTitle = hero.animatedTitles.reduce(
+        (longest, title) => (title.length > longest.length ? title : longest),
+        ""
+    );
 
     useEffect(() => {
         const ctx = gsap.context(() => {
@@ -156,15 +160,23 @@ export default function Hero() {
                         Hello, I&apos;m
                     </p>
 
-                    {/* Animated Title with Typewriter Effect */}
+                    {/* Animated Title with Typewriter Effect.
+                        The invisible spacer holds the height of the longest title in
+                        the same grid cell, so the layout never shifts while text is
+                        being typed or deleted. */}
                     <h1 className="hero-name-container text-5xl md:text-7xl lg:text-8xl font-serif font-bold tracking-tight mb-6 opacity-0">
-                        <TypewriterText
-                            titles={hero.animatedTitles}
-                            className="block text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/50"
-                            typingSpeed={70}
-                            deletingSpeed={40}
-                            pauseDuration={1200}
-                        />
+                        <span className="grid">
+                            <span className="invisible col-start-1 row-start-1" aria-hidden="true">
+                                {longestTitle}
+                            </span>
+                            <TypewriterText
+                                titles={hero.animatedTitles}
+                                className="col-start-1 row-start-1 self-start justify-self-center block text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/50"
+                                typingSpeed={70}
+                                deletingSpeed={40}
+                                pauseDuration={1200}
+                            />
+                        </span>
                     </h1>
 
                     <p className="hero-description text-lg text-muted-foreground/80 mb-12 max-w-2xl mx-auto leading-relaxed opacity-0">
